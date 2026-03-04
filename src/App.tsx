@@ -440,52 +440,42 @@ const HomePage = ({ setPage }: { setPage: (p: Page) => void }) => {
 
       {/* Testimonials Section */}
       <section className="py-24 bg-white overflow-hidden">
-        <div className="max-w-7xl mx-auto px-6">
-          <div className="grid lg:grid-cols-2 gap-16 items-center">
-            <div>
-              <span className="text-gold uppercase tracking-[0.3em] text-xs font-bold mb-4 block">Client Success</span>
-              <h2 className="text-4xl md:text-5xl font-serif font-bold text-navy mb-8">What Our Clients Say</h2>
-              <div className="space-y-8">
-                {[
-                  {
-                    text: "IndusLaw handled my corporate merger with incredible precision. Their attention to detail and strategic thinking saved us millions.",
-                    author: "Robert Chen",
-                    role: "CEO, TechFlow Systems",
-                    rating: 5
-                  },
-                  {
-                    text: "In a very difficult family matter, Esha Bharadwaj provided not just legal expertise, but genuine compassion. I couldn't have asked for better representation.",
-                    author: "Sarah Jenkins",
-                    role: "Private Client",
-                    rating: 5
-                  }
-                ].map((t, i) => (
-                  <div key={i} className="bg-off-white p-8 border-l-4 border-gold italic">
-                    <div className="flex gap-1 mb-4">
-                      {[...Array(t.rating)].map((_, i) => <Star key={i} className="w-4 h-4 fill-gold text-gold" />)}
-                    </div>
-                    <p className="text-charcoal/80 mb-6 leading-relaxed">"{t.text}"</p>
-                    <div className="flex items-center gap-4">
-                      <div className="w-10 h-10 rounded-full bg-navy/10 flex items-center justify-center font-serif font-bold text-navy">
-                        {t.author[0]}
-                      </div>
-                      <div>
-                        <div className="text-sm font-bold text-navy">{t.author}</div>
-                        <div className="text-xs text-charcoal/50">{t.role}</div>
-                      </div>
-                    </div>
+        <div className="max-w-4xl mx-auto px-6">
+          <div className="text-center mb-16">
+            <span className="text-gold uppercase tracking-[0.3em] text-xs font-bold mb-4 block">Client Success</span>
+            <h2 className="text-4xl md:text-5xl font-serif font-bold text-navy mb-8">What Our Clients Say</h2>
+          </div>
+          <div className="space-y-8">
+            {[
+              {
+                text: "IndusLaw handled my corporate merger with incredible precision. Their attention to detail and strategic thinking saved us millions.",
+                author: "Robert Chen",
+                role: "CEO, TechFlow Systems",
+                rating: 5
+              },
+              {
+                text: "In a very difficult family matter, Esha Bharadwaj provided not just legal expertise, but genuine compassion. I couldn't have asked for better representation.",
+                author: "Sarah Jenkins",
+                role: "Private Client",
+                rating: 5
+              }
+            ].map((t, i) => (
+              <div key={i} className="bg-off-white p-8 border-l-4 border-gold italic">
+                <div className="flex gap-1 mb-4">
+                  {[...Array(t.rating)].map((_, i) => <Star key={i} className="w-4 h-4 fill-gold text-gold" />)}
+                </div>
+                <p className="text-charcoal/80 mb-6 leading-relaxed">"{t.text}"</p>
+                <div className="flex items-center gap-4">
+                  <div className="w-10 h-10 rounded-full bg-navy/10 flex items-center justify-center font-serif font-bold text-navy">
+                    {t.author[0]}
                   </div>
-                ))}
+                  <div>
+                    <div className="text-sm font-bold text-navy">{t.author}</div>
+                    <div className="text-xs text-charcoal/50">{t.role}</div>
+                  </div>
+                </div>
               </div>
-            </div>
-            <div className="relative">
-              <img 
-                src="https://images.unsplash.com/photo-1521791136364-798a7bc0d262?auto=format&fit=crop&q=80&w=800" 
-                alt="Lawyers meeting" 
-                className="rounded-lg shadow-2xl"
-                referrerPolicy="no-referrer"
-              />
-            </div>
+            ))}
           </div>
         </div>
       </section>
